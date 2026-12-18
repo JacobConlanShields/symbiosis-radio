@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://symbiosis-radio.pages.dev/sitemap.xml

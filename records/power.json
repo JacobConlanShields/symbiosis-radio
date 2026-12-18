@@ -1,0 +1,32 @@
+{
+  "id": "power",
+  "title": "The work that can wait",
+  "date": "2026-12-13",
+  "revision": 1,
+  "show": "Field Notes",
+  "tags": [
+    "energy",
+    "scheduling",
+    "coordination"
+  ],
+  "summary": "A flexible job has two decisions hidden inside it. What should run, and when should the grid carry it?",
+  "scales": {
+    "micro": "An agent can distinguish a task with a hard deadline from a background refresh.",
+    "meso": "A scheduler can move flexible work into hours when lower-carbon electricity is expected to be more plentiful.",
+    "macro": "A fleet that follows one forecast could create a new peak. Whether that happens depends on the grid and other users."
+  },
+  "claims": [
+    {
+      "claim": "Google reports shifting flexible computing tasks within the day using forecasts of electricity supply and demand for compute.",
+      "source": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/data-centers-work-harder-sun-shines-wind-blows/",
+      "limit": "This operator account does not measure the marginal impact of your next request. The new peak is a hypothesis.",
+      "test": "Simulate ten queues with a shared hourly intensity trace. Compare immediate dispatch, lowest-intensity dispatch and staggered starts. Track estimated emissions, maximum load and missed deadlines. Discard any policy that misses a hard deadline."
+    }
+  ],
+  "related": [
+    "forage"
+  ],
+  "corrections": [],
+  "kind": "field note",
+  "url": "https://symbiosis-radio.pages.dev/records/power.html"
+}
